@@ -1,7 +1,6 @@
 /// The full script to be used in QuPath's script editor (</>) can be found below
 /// NOTE: Any line of code preceded by "/" is inactivated and will not be executed
 /// NOTE: Any manual changes to e.g. settings in detect.cells.WatershedCellDetection (min/max diameter or Makemeasurements are not automatically updated in the script and will either have to be manually forced in QuPath's interface window, or have to be adjusted in the script below.
-/// NOTE: For more information, we refer to the original STAR Protocol
 
 ////  Detect objects after creating full image annotation
 
